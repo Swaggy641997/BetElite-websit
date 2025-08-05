@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Elegance</title>
+  <link rel="stylesheet" href="styel.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet" />
+  <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+</head>
+<body>
+  <header class="navbar">
+    <div class="logo">Elegance</div>
+    <nav class="nav-links">
+      <a href="#">Home</a>
+      <a href="#">Shop</a>
+      <a href="#">Collections</a>
+      <a href="#">About</a>
+      <a href="#">Contact</a>
+    </nav>
+    <div class="icons">
+      <i class="fas fa-search"></i>
+      <i class="fas fa-user"></i>
+      <div class="cart-icon">
+        <i class="fas fa-bag-shopping"></i>
+        <span class="cart-count">3</span>
+      </div>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="hero-left">
+      <h1>Discover Your Perfect Style</h1>
+      <p>Explore our curated collection of premium fashion and accessories for the modern individual.</p>
+      <div class="buttons">
+        <button class="button">
+          Shop Now
+          <svg fill="currentColor" viewBox="0 0 24 24" class="icon">
+            <path
+              clip-rule="evenodd"
+              d="M12 2.25c-5.385 0-9.75 4.365-9.75 9.75s4.365 9.75 9.75 9.75 9.75-4.365 9.75-9.75S17.385 2.25 12 2.25zm4.28 10.28a.75.75 0 000-1.06l-3-3a.75.75 0 10-1.06 1.06l1.72 1.72H8.25a.75.75 0 000 1.5h5.69l-1.72 1.72a.75.75 0 101.06 1.06l3-3z"
+              fill-rule="evenodd"
+            ></path>
+          </svg>
+        </button>
+
+        
+        
+        <button class="button button-item">
+          <span class="button-bg">
+            <span class="button-bg-layers">
+              <span class="button-bg-layer button-bg-layer-1 -purple"></span>
+              <span class="button-bg-layer button-bg-layer-2 -turquoise"></span>
+              <span class="button-bg-layer button-bg-layer-3 -yellow"></span>
+            </span>
+          </span>
+          <span class="button-inner">
+            <span class="button-inner-static">Explore Collections</span>
+            <span class="button-inner-hover">Explore Collections</span>
+          </span>
+        </button>
+      </div>
+    </div>
+    <div class="hero-right">
+      <div class="image-wrapper">
+        <img src="image/359118ec72c357d1a8e2f143ac23f044.jpg" alt="Fashion model" />
+        <div class="collection-tag">
+          <strong>New Collection</strong><br>
+          <span>Summer 2023</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="featured-section">
+  <div class="featured-header">
+    <h2>Featured Products</h2>
+    <a href="#">View All</a>
+  </div>
+
+  <div class="product-grid">
+    <!-- Product 1 -->
+    <div class="product-card">
+      <div class="product-image">
+        <img src="image/426afebeda95fd5ee4132d0d59c4bcb6.jpg" alt="Cotton Shirt" />
+        <span class="badge new">New</span>
+      </div>
+      <div class="product-info">
+        <p class="category">Clothing</p>
+        <h4>Premium Cotton Shirt</h4>
+        <p class="price">$59.99</p>
+      </div>
+    </div>
+
+    <!-- Product 2 -->
+    <div class="product-card">
+      <div class="product-image">
+        <img src="image/47a372295aa19240c5f57f8fe98e0fb0.jpg" alt="Leather Bag" />
+        <span class="badge discount">15% OFF</span>
+      </div>
+      <div class="product-info">
+        <p class="category">Accessories</p>
+        <h4>Designer Leather Bag</h4>
+        <p class="price"><span class="discount-price">$110.49</span> <span class="original-price">$129.99</span></p>
+      </div>
+    </div>
+
+    <!-- Product 3 -->
+    <div class="product-card">
+      <div class="product-image">
+        <img src="image/66ccd4f84b75b0aa18639e157a650a81.jpg" alt="Minimalist Watch" />
+      </div>
+      <div class="product-info">
+        <p class="category">Accessories</p>
+        <h4>Minimalist Watch</h4>
+        <p class="price">$89.99</p>
+      </div>
+    </div>
+
+    <!-- Product 4 -->
+    <div class="product-card">
+      <div class="product-image">
+        <img src="image/506dc4516908f51411dbe9912e4b59ea.jpg" alt="Sunglasses" />
+        <span class="badge new">New</span>
+      </div>
+      <div class="product-info">
+        <p class="category">Accessories</p>
+        <h4>Signature Sunglasses</h4>
+        <p class="price">$79.99</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+ <section class="new-arrivals">
+    <h2>New Arrivals</h2>
+    <p>Discover our latest products and stay ahead with the newest trends.</p>
+
+    <!-- Category Buttons -->
+    <div class="category-buttons">
+      <button class="active" data-filter="all">All</button>
+      <button data-filter="clothing">Clothing</button>
+      <button data-filter="accessories">Accessories</button>
+      <button data-filter="footwear">Footwear</button>
+    </div>
+
+    <!-- Product Grid -->
+    <div class="products">
+
+      <div class="product-card" data-category="clothing">
+        <div class="product-image">
+          <img src="image/a7e90dd949514229dc04291d21ad2d40.jpg" alt="Classic White T-Shirt">
+          <span class="badge">New</span>
+        </div>
+        <div class="product-info">
+          <p class="category">Clothing</p>
+          <h3>Classic White T-Shirt</h3>
+          <p class="price">$29.99</p>
+        </div>
+      </div>
+
+      <div class="product-card" data-category="clothing">
+        <div class="product-image">
+          <img src="image/73eec9ecb8c833ba392898d58690117e.jpg" alt="Slim Fit Jeans">
+          <span class="badge red">10% OFF</span>
+        </div>
+        <div class="product-info">
+          <p class="category">Clothing</p>
+          <h3>Slim Fit Jeans</h3>
+          <p class="price">$53.99 <span class="old-price">$59.99</span></p>
+        </div>
+      </div>
+
+      <div class="product-card" data-category="accessories">
+        <div class="product-image">
+          <img src="image/2170b9eaa15dc4f15cfa9f310fc5796b.jpg" alt="Leather Wallet">
+        </div>
+        <div class="product-info">
+          <p class="category">Accessories</p>
+          <h3>Leather Wallet</h3>
+          <p class="price">$49.99</p>
+        </div>
+      </div>
+
+      <div class="product-card" data-category="footwear">
+        <div class="product-image">
+          <img src="image/73dccc6322d16ead620fb3a5511582c9.jpg" alt="Running Shoes">
+          <span class="badge">New</span>
+        </div>
+        <div class="product-info">
+          <p class="category">Footwear</p>
+          <h3>Running Shoes</h3>
+          <p class="price">$89.99</p>
+        </div>
+      </div>
+
+      <div class="product-card" data-category="clothing">
+        <div class="product-image">
+          <img src="image/a7e90dd949514229dc04291d21ad2d40.jpg" alt="Classic White T-Shirt">
+          <span class="badge">New</span>
+        </div>
+        <div class="product-info">
+          <p class="category">Clothing</p>
+          <h3>Classic White T-Shirt</h3>
+          <p class="price">$29.99</p>
+        </div>
+      </div>
+
+      <div class="product-card" data-category="clothing">
+        <div class="product-image">
+          <img src="image/73eec9ecb8c833ba392898d58690117e.jpg" alt="Slim Fit Jeans">
+          <span class="badge red">10% OFF</span>
+        </div>
+        <div class="product-info">
+          <p class="category">Clothing</p>
+          <h3>Slim Fit Jeans</h3>
+          <p class="price">$53.99 <span class="old-price">$59.99</span></p>
+        </div>
+      </div>
+
+      <div class="product-card" data-category="accessories">
+        <div class="product-image">
+          <img src="image/2170b9eaa15dc4f15cfa9f310fc5796b.jpg" alt="Leather Wallet">
+        </div>
+        <div class="product-info">
+          <p class="category">Accessories</p>
+          <h3>Leather Wallet</h3>
+          <p class="price">$49.99</p>
+        </div>
+      </div>
+
+      <div class="product-card" data-category="footwear">
+        <div class="product-image">
+          <img src="image/73dccc6322d16ead620fb3a5511582c9.jpg" alt="Running Shoes">
+          <span class="badge">New</span>
+        </div>
+        <div class="product-info">
+          <p class="category">Footwear</p>
+          <h3>Running Shoes</h3>
+          <p class="price">$89.99</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+   <!-- Testimonials Section -->
+  <section class="testimonials">
+    <h2>What Our Customers Say</h2>
+    <p>Hear from our satisfied customers about their shopping experience with us.</p>
+    <div class="testimonial-cards">
+      <!-- Card 1 -->
+      <div class="card">
+        <div class="stars">⭐⭐⭐⭐⭐</div>
+        <p class="quote">"I've been shopping here for years and the quality never disappoints. The customer service is exceptional and delivery is always on time."</p>
+        <div class="user">
+          <img src="image/8333806610eb28dbd855bbae1b08e246.jpg" alt="Emily Johnson">
+          <div>
+            <h4>Emily Johnson</h4>
+            <p>Fashion Enthusiast</p>
+          </div>
+        </div>
+      </div>
+      <!-- Card 2 -->
+      <div class="card">
+        <div class="stars">⭐⭐⭐⭐⭐</div>
+        <p class="quote">"The selection of products is amazing. I always find exactly what I'm looking for, and often discover new items I love."</p>
+        <div class="user">
+          <img src="image/d9b61a74e0ca7c64d50d27bb42013b4b.jpg" alt="Michael Chen">
+          <div>
+            <h4>Michael Chen</h4>
+            <p>Regular Customer</p>
+          </div>
+        </div>
+      </div>
+      <!-- Card 3 -->
+      <div class="card">
+        <div class="stars">⭐⭐⭐⭐☆</div>
+        <p class="quote">"As someone who values quality and design, this store has become my go-to for all fashion needs. The attention to detail is remarkable."</p>
+        <div class="user">
+          <img src="image/3cb98faeb06851d1a4df83e919d2aeb4.jpg" alt="Sophia Martinez">
+          <div>
+            <h4>Sophia Martinez</h4>
+            <p>Style Blogger</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer Section -->
+  <footer>
+    <div class="footer-content">
+      <div class="footer-col">
+        <h3>Elegance</h3>
+        <p>Premium fashion and accessories for the modern individual.</p>
+        <div class="social-icons">
+          <i>🌐</i><i>📘</i><i>📷</i><i>▶️</i>
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <h4>Shop</h4>
+        <ul>
+          <li>All Products</li>
+          <li>New Arrivals</li>
+          <li>Featured</li>
+          <li>Clothing</li>
+          <li>Accessories</li>
+          <li>Footwear</li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Customer Service</h4>
+        <ul>
+          <li>Contact Us</li>
+          <li>Shipping & Returns</li>
+          <li>FAQs</li>
+          <li>Size Guide</li>
+          <li>Track Order</li>
+        </ul>
+      </div>
+
+      <div class="footer-col newsletter">
+        <h4>Newsletter</h4>
+        <p>Subscribe to receive updates, access to exclusive deals, and more.</p>
+        <div class="newsletter-form">
+          <input type="email" placeholder="Enter your email">
+          <button>📧</button>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2023 Elegance. All rights reserved.</p>
+      <div class="links">
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms of Service</a>
+        <a href="#">Cookies</a>
+      </div>
+    </div>
+  </footer>
+
+
+  <script src="script.js"></script>
+</body>
+</html>
